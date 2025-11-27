@@ -1,0 +1,78 @@
+.navbar {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    width: 100%;
+    height: 55px;
+    background: #0F4C81;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    font-size: 20px;
+}
+
+.home-link{
+    color: white;
+    text-decoration: none;
+    margin-bottom: 2.7em;
+    padding-left: 1em;
+    padding-right: 1em;
+
+}
+.nav-left{
+
+    display: flex;
+    align-items:center;
+    font-size: 20px;
+    font-weight: bold;
+    padding-top: 3em;
+
+}
+.hrms-logo{
+    padding-left:1em ;
+    height:40px;
+    width:40px;
+    margin-bottom: 2.7em;
+
+}
+.nav-right{
+    display: flex;
+margin-left: 2em;
+    gap:25px;
+ padding-right: 2em ;
+}
+.nav-center {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-center a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.nav-center a:hover {
+    text-decoration: underline;
+}
+
+
+
+.admin-name {
+    font-weight: bold;
+    color: #2cea89
+}
+
+.logout-btn {
+    background: #ff4646;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.logout-btn:hover {
+    background: #d93636;
+}

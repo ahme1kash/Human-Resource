@@ -1,0 +1,7 @@
+PORT= "number"
+DB_HOST= "host"
+DB_PORT= "postgresport"
+DB_USER= postgres
+DB_PASSWORD= "your db password"
+DB_NAME="your db name"
+JWT_SECRET= "secret token"

@@ -1,0 +1,95 @@
+.team-form{
+  display: flex;
+    flex-direction:row;
+    justify-content: center;
+
+}
+.teams-container {
+    padding: 20px;
+}
+::placeholder{
+    text-align: center;
+    font-size: 1.4em;
+}
+.header-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.add-btn {
+    padding: 8px 12px;
+    background: green;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.team-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.team-table th,
+.team-table td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+}
+
+.edit-btn {
+    margin-right: 6px;
+    padding: 5px 10px;
+    background: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.del-btn {
+    padding: 5px 10px;
+    background: red;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.form-box {
+    margin-top: 25px;
+    padding: 20px;
+    width: 350px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.form-box form {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-box input {
+    margin-bottom: 10px;
+    padding: 8px;
+}
+
+.submit-btn {
+    background: green;
+    color: white;
+    padding: 8px;
+    border: none;
+    margin-top: 5px;
+}
+
+.cancel-btn {
+    background: gray;
+    color: white;
+    padding: 8px;
+    border: none;
+    margin-top: 5px;
+}

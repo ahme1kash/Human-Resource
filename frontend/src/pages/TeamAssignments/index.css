@@ -1,0 +1,46 @@
+.assign-container {
+    padding: 20px;
+}
+
+.team-select-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.assign-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.assign-table th,
+.assign-table td {
+    border: 1px solid #ccc;
+    padding: 10px;
+}
+
+.revoke-btn {
+    padding: 5px 10px;
+    background: red;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.add-row {
+    margin-top: 15px;
+    display: flex;
+    gap: 10px;
+}
+
+.assign-btn {
+    padding: 8px 12px;
+    background: green;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
